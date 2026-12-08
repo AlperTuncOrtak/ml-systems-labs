@@ -1,0 +1,18 @@
+{
+  "run_name": "baseline",
+  "batch_size": 128,
+  "accum_steps": 1,
+  "optimizer": "adam",
+  "scheduler": "none",
+  "num_workers": 0,
+  "epochs": 5,
+  "final_val_acc": 0.8972,
+  "best_val_acc": 0.8972,
+  "test_acc": 0.892,
+  "test_loss": 0.2975,
+  "mean_samples_per_s": 6775.3,
+  "total_train_time_s": 40.6,
+  "baseline_rss_mb": 418.7,
+  "peak_rss_mb": 471.7,
+  "mlflow_run_id": "9039770606d04acc86a33eb868f8fad8"
+}

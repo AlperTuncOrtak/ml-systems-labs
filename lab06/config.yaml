@@ -1,0 +1,32 @@
+# Lab 6 training config. Every script reads this file; studies override single keys.
+seed: 42
+experiment: lab06
+run_name: baseline
+
+data:
+  root: data            # relative to the repo root (shared with Lab 3)
+  val_size: 5000
+  num_workers: 1        # DataLoader workers for the training set (best in workers_study, Step 3)
+  eval_batch_size: 1024
+
+model:
+  name: cnn             # best Lab 3 model: Conv16-Pool-Conv32-Pool-Linear, 20,490 params
+
+train:
+  epochs: 5
+  batch_size: 128
+  accum_steps: 1        # gradient accumulation: effective batch = batch_size * accum_steps
+  optimizer: adam       # adam | sgd
+  lr: 0.001
+  momentum: 0.9         # used by sgd only
+  weight_decay: 0.0
+  scheduler: none       # none | step | cosine | plateau
+  step_size: 4          # StepLR
+  gamma: 0.1            # StepLR
+  plateau_factor: 0.5   # ReduceLROnPlateau
+  plateau_patience: 1   # ReduceLROnPlateau
+
+checkpoint:
+  dir: checkpoints      # relative to lab06/, git-ignored
+  resume: false
+  stop_after_epoch: null   # set to simulate an interruption

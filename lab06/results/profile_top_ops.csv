@@ -1,0 +1,16 @@
+operator,calls,self_cpu_s
+aten::convolution_backward,860,3.753
+enumerate(DataLoader)#_SingleProcessDataLoaderIter.__next__,431,1.588
+aten::_nnpack_spatial_convolution,860,1.485
+aten::max_pool2d_with_indices,860,1.247
+ConvolutionBackward0,860,0.347
+aten::max_pool2d,860,0.192
+aten::conv2d,860,0.133
+aten::threshold_backward,860,0.122
+aten::sum,110430,0.118
+aten::_convolution,860,0.104
+aten::max_pool2d_with_indices_backward,860,0.099
+aten::clamp_min,860,0.083
+aten::div,57580,0.059
+aten::eq,55000,0.056
+aten::fill_,111720,0.046

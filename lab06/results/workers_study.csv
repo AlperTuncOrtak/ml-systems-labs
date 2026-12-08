@@ -1,0 +1,6 @@
+num_workers,first_batch_s,data_only_s,data_only_samples_per_s,train_epoch_s,train_samples_per_s,compute_only_s,bottleneck
+0,0.004,1.1,50054,7.99,6885,6.87,model compute
+1,1.969,3.15,17454,6.98,7875,6.87,model compute
+2,2.731,3.36,16387,7.25,7590,6.87,model compute
+4,4.771,5.1,10794,7.06,7787,6.87,model compute
+8,9.768,10.03,5486,7.07,7775,6.87,model compute
