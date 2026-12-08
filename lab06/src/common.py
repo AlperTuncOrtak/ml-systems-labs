@@ -12,7 +12,7 @@ import psutil
 import torch
 import torch.nn as nn
 import yaml
-from torch.utils.data import DataLoader, random_split
+from torch.utils.data import DataLoader, RandomSampler, random_split
 from torchvision import datasets, transforms
 
 torch.set_num_threads(1)
@@ -80,7 +80,13 @@ def get_datasets(cfg):
 
 
 def make_loader(ds, batch_size, num_workers=0, shuffle=False, generator=None):
-    return DataLoader(ds, batch_size=batch_size, shuffle=shuffle, generator=generator,
+    """The shuffle order comes only from `generator`, so restoring its state on resume
+    gives the exact same sample order. Worker seeds use a separate generator: with
+    persistent workers, DataLoader draws a worker seed once per loader, and drawing it
+    from the shuffle generator would shift the order after a resume."""
+    sampler = RandomSampler(ds, generator=generator) if shuffle else None
+    return DataLoader(ds, batch_size=batch_size, sampler=sampler,
+                      generator=torch.Generator().manual_seed(0),
                       num_workers=num_workers, persistent_workers=num_workers > 0)
 
 

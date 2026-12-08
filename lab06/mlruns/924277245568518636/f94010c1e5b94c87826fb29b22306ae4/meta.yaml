@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/alpertuncortak/Desktop/Kisisel/okul%20odevleri%205.TH/ml-systems-labs/lab06/mlruns/924277245568518636/f94010c1e5b94c87826fb29b22306ae4/artifacts
+end_time: 1796729400674
+entry_point_name: ''
+experiment_id: '924277245568518636'
+lifecycle_stage: deleted
+run_id: f94010c1e5b94c87826fb29b22306ae4
+run_name: resume_reference
+run_uuid: f94010c1e5b94c87826fb29b22306ae4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796729361567
+status: 3
+tags: []
+user_id: alpertuncortak

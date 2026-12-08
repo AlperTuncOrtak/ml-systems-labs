@@ -1,0 +1,18 @@
+{
+  "run_name": "adam_plateau",
+  "batch_size": 128,
+  "accum_steps": 1,
+  "optimizer": "adam",
+  "scheduler": "plateau",
+  "num_workers": 1,
+  "epochs": 10,
+  "final_val_acc": 0.9046,
+  "best_val_acc": 0.9052,
+  "test_acc": 0.9005,
+  "test_loss": 0.2703,
+  "mean_samples_per_s": 7770.0,
+  "total_train_time_s": 71.1,
+  "baseline_rss_mb": 396.2,
+  "peak_rss_mb": 604.2,
+  "mlflow_run_id": "410f580e154b407596fae18d33a51b90"
+}

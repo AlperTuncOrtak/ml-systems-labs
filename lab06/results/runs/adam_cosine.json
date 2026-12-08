@@ -1,0 +1,18 @@
+{
+  "run_name": "adam_cosine",
+  "batch_size": 128,
+  "accum_steps": 1,
+  "optimizer": "adam",
+  "scheduler": "cosine",
+  "num_workers": 1,
+  "epochs": 10,
+  "final_val_acc": 0.906,
+  "best_val_acc": 0.9074,
+  "test_acc": 0.902,
+  "test_loss": 0.2697,
+  "mean_samples_per_s": 7782.6,
+  "total_train_time_s": 71.0,
+  "baseline_rss_mb": 548.5,
+  "peak_rss_mb": 604.2,
+  "mlflow_run_id": "4c1cb3f60f544fe78998002bf5180b25"
+}

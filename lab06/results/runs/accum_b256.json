@@ -1,0 +1,18 @@
+{
+  "run_name": "accum_b256",
+  "batch_size": 256,
+  "accum_steps": 1,
+  "optimizer": "adam",
+  "scheduler": "none",
+  "num_workers": 1,
+  "epochs": 5,
+  "final_val_acc": 0.8902,
+  "best_val_acc": 0.8902,
+  "test_acc": 0.8879,
+  "test_loss": 0.3157,
+  "mean_samples_per_s": 7561.9,
+  "total_train_time_s": 36.6,
+  "baseline_rss_mb": 564.0,
+  "peak_rss_mb": 632.7,
+  "mlflow_run_id": "122d49d6141844398f0495215b609c65"
+}

@@ -1,0 +1,27 @@
+checkpoint:
+  dir: checkpoints
+  resume: false
+  stop_after_epoch: null
+data:
+  eval_batch_size: 1024
+  num_workers: 1
+  root: data
+  val_size: 5000
+experiment: lab06
+model:
+  name: cnn
+run_name: batch_32
+seed: 42
+train:
+  accum_steps: 1
+  batch_size: 32
+  epochs: 5
+  gamma: 0.1
+  lr: 0.001
+  momentum: 0.9
+  optimizer: adam
+  plateau_factor: 0.5
+  plateau_patience: 1
+  scheduler: none
+  step_size: 4
+  weight_decay: 0.0

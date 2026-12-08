@@ -1,0 +1,18 @@
+{
+  "run_name": "adam_step",
+  "batch_size": 128,
+  "accum_steps": 1,
+  "optimizer": "adam",
+  "scheduler": "step",
+  "num_workers": 1,
+  "epochs": 10,
+  "final_val_acc": 0.9036,
+  "best_val_acc": 0.9036,
+  "test_acc": 0.8992,
+  "test_loss": 0.2795,
+  "mean_samples_per_s": 7658.4,
+  "total_train_time_s": 72.1,
+  "baseline_rss_mb": 397.3,
+  "peak_rss_mb": 601.2,
+  "mlflow_run_id": "d6b1968d30eb4f4fbf9541c802f0260f"
+}

@@ -1,0 +1,18 @@
+{
+  "run_name": "resume_reference",
+  "batch_size": 128,
+  "accum_steps": 1,
+  "optimizer": "adam",
+  "scheduler": "none",
+  "num_workers": 1,
+  "epochs": 5,
+  "final_val_acc": 0.8952,
+  "best_val_acc": 0.8972,
+  "test_acc": 0.8913,
+  "test_loss": 0.3051,
+  "mean_samples_per_s": 7533.6,
+  "total_train_time_s": 36.8,
+  "baseline_rss_mb": 464.1,
+  "peak_rss_mb": 587.0,
+  "mlflow_run_id": "962a32937dd44bda87c6d349199f8189"
+}

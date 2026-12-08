@@ -1,0 +1,18 @@
+{
+  "run_name": "sgd_step",
+  "batch_size": 128,
+  "accum_steps": 1,
+  "optimizer": "sgd",
+  "scheduler": "step",
+  "num_workers": 1,
+  "epochs": 10,
+  "final_val_acc": 0.9122,
+  "best_val_acc": 0.9126,
+  "test_acc": 0.9121,
+  "test_loss": 0.2537,
+  "mean_samples_per_s": 7801.8,
+  "total_train_time_s": 70.7,
+  "baseline_rss_mb": 466.9,
+  "peak_rss_mb": 601.2,
+  "mlflow_run_id": "06ef5e64421a4748ae42479cdfbc6a4e"
+}

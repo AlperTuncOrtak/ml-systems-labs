@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/alpertuncortak/Desktop/Kisisel/okul%20odevleri%205.TH/ml-systems-labs/lab06/mlruns/924277245568518636/43ddd543a2de426f830b96d54ee3b681/artifacts
+end_time: 1796728968125
+entry_point_name: ''
+experiment_id: '924277245568518636'
+lifecycle_stage: active
+run_id: 43ddd543a2de426f830b96d54ee3b681
+run_name: sgd_cosine
+run_uuid: 43ddd543a2de426f830b96d54ee3b681
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796728892269
+status: 3
+tags: []
+user_id: alpertuncortak

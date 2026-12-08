@@ -1,0 +1,18 @@
+{
+  "run_name": "batch_32",
+  "batch_size": 32,
+  "accum_steps": 1,
+  "optimizer": "adam",
+  "scheduler": "none",
+  "num_workers": 1,
+  "epochs": 5,
+  "final_val_acc": 0.9046,
+  "best_val_acc": 0.9046,
+  "test_acc": 0.9035,
+  "test_loss": 0.2725,
+  "mean_samples_per_s": 6756.2,
+  "total_train_time_s": 40.8,
+  "baseline_rss_mb": 441.4,
+  "peak_rss_mb": 553.2,
+  "mlflow_run_id": "d805801c1089420f82174411e6d91796"
+}

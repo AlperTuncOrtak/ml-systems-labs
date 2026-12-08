@@ -1,0 +1,18 @@
+{
+  "run_name": "sgd_cosine",
+  "batch_size": 128,
+  "accum_steps": 1,
+  "optimizer": "sgd",
+  "scheduler": "cosine",
+  "num_workers": 1,
+  "epochs": 10,
+  "final_val_acc": 0.9122,
+  "best_val_acc": 0.9128,
+  "test_acc": 0.9124,
+  "test_loss": 0.2524,
+  "mean_samples_per_s": 7773.1,
+  "total_train_time_s": 71.0,
+  "baseline_rss_mb": 402.6,
+  "peak_rss_mb": 601.2,
+  "mlflow_run_id": "43ddd543a2de426f830b96d54ee3b681"
+}
