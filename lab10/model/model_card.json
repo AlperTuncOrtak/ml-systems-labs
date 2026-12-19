@@ -1,0 +1,62 @@
+{
+  "input_schema": "28 x 28 grayscale float32, (pixel / 255 - mean) / std",
+  "output_schema": "10 class probabilities (softmax)",
+  "classes": [
+    "T-shirt/top",
+    "Trouser",
+    "Pullover",
+    "Dress",
+    "Coat",
+    "Sandal",
+    "Shirt",
+    "Sneaker",
+    "Bag",
+    "Ankle boot"
+  ],
+  "reference_features": {
+    "input_brightness": {
+      "mean": 0.2847,
+      "std": 0.1259
+    },
+    "input_contrast": {
+      "mean": 0.3201,
+      "std": 0.0791
+    }
+  },
+  "artifacts": {
+    "structured_50": {
+      "path": "lab10/model/structured_50.pt",
+      "arch": "lab07_cnn",
+      "sha256": "81cf375cce3d6f6a8a144d1f2956b57205fbc9e02cdebf28ed7dbf4f4a28f386",
+      "size_kb": 1864.9,
+      "params": 476474,
+      "normalisation": {
+        "mean": 0.286,
+        "std": 0.353,
+        "valid_min": -0.8102,
+        "valid_max": 2.0227
+      },
+      "reference_acc": 0.9244,
+      "test_acc_10000": 0.9244,
+      "test_acc_fixture_1000": 0.929,
+      "regression_threshold": 0.9044
+    },
+    "project_baseline": {
+      "path": "project/models/baseline_fp32.pt",
+      "arch": "project_cnn",
+      "sha256": "6aea367ea89b9bacce679c9088e7be477388fb5c2cb06384d0ad65b76619feb4",
+      "size_kb": 6561.2,
+      "params": 1676650,
+      "normalisation": {
+        "mean": 0.2856,
+        "std": 0.3527,
+        "valid_min": -0.8098,
+        "valid_max": 2.0255
+      },
+      "reference_acc": 0.9385,
+      "test_acc_10000": 0.9385,
+      "test_acc_fixture_1000": 0.938,
+      "regression_threshold": 0.9185
+    }
+  }
+}

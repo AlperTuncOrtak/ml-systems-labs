@@ -1,0 +1,43 @@
+# Lab 10: serving configuration. Paths are relative to the repository root.
+default_artifact: structured_50          # override with the MODEL_NAME environment variable
+
+artifacts:
+  structured_50:                         # Lab 7 CNN with 50 % of filters removed (Lab 8 "Mobile" choice)
+    path: lab10/model/structured_50.pt
+    arch: lab07_cnn
+    mean: 0.2860                         # normalisation the model was trained with (lab07/src/common.py)
+    std: 0.3530
+    reference_acc: 0.9244                # Lab 8 test accuracy (10,000 images)
+  project_baseline:                      # individual project: ProjectCNN float32 baseline (project/)
+    path: project/models/baseline_fp32.pt
+    arch: project_cnn
+    mean: 0.2856                         # project/results/data_manifest.yaml (training split only)
+    std: 0.3527
+    reference_acc: 0.9385                # project/metrics.json
+
+regression:
+  allowed_drop: 0.02                     # threshold = reference_acc - 0.02 (lab manual)
+  fixture: lab10/tests/data/test_1000.npz
+
+serving:
+  threads: 1                             # same as the Lab 9 protocol
+  request_log: lab10/logs/requests.jsonl # override with REQUEST_LOG
+
+monitoring:
+  reference: lab10/model/reference.npz   # features of 10,000 training images
+  window: 500                            # most recent requests compared with the reference
+  ks_p_alert: 0.01                       # alert if KS p < 0.01 ...
+  psi_alert: 0.2                         # ... or PSI > 0.2
+  retrain_consecutive_drift_days: 3
+  retrain_max_accuracy_drop: 0.05        # absolute (5 percentage points below reference_acc)
+
+simulation:                              # scripts/simulate_drift.py
+  requests_per_day: 500
+  days:                                  # brightness shift added to raw pixels in [0, 1], then clipped
+    - {name: day 1, shift: 0.0}
+    - {name: day 2, shift: 0.0}
+    - {name: day 3, shift: 0.03}         # mild shift (e.g. a new camera / lighting)
+    - {name: day 4, shift: 0.03}
+    - {name: day 5, shift: 0.03}
+    - {name: day 6, shift: 0.15}         # strong shift
+    - {name: day 7, shift: 0.15}

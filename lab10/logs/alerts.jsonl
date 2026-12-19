@@ -1,0 +1,5 @@
+{"time": "2026-12-19T12:09:07.589074+00:00", "day": "day 3", "type": "DRIFT", "reasons": ["input_brightness: KS p = 2.23e-05 < 0.01"]}
+{"time": "2026-12-19T12:09:08.021847+00:00", "day": "day 4", "type": "DRIFT", "reasons": ["input_brightness: KS p = 3.78e-04 < 0.01"]}
+{"time": "2026-12-19T12:09:08.453958+00:00", "day": "day 5", "type": "DRIFT", "reasons": ["input_brightness: KS p = 2.42e-05 < 0.01"]}
+{"time": "2026-12-19T12:09:08.895910+00:00", "day": "day 6", "type": "DRIFT", "reasons": ["input_brightness: KS p = 2.77e-85 < 0.01", "input_brightness: PSI = 2.385 > 0.2", "input_contrast: KS p = 3.59e-06 < 0.01", "input_contrast: PSI = 0.715 > 0.2"]}
+{"time": "2026-12-19T12:09:09.339057+00:00", "day": "day 7", "type": "DRIFT", "reasons": ["input_brightness: KS p = 2.14e-81 < 0.01", "input_brightness: PSI = 2.654 > 0.2", "input_contrast: KS p = 2.23e-06 < 0.01", "input_contrast: PSI = 0.720 > 0.2"]}
