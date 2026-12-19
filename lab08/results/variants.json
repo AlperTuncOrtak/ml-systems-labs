@@ -1,0 +1,114 @@
+{
+  "baseline_fp32": {
+    "test_acc": 0.9197,
+    "size_kb": 3899.2,
+    "latency_b1_ms": 0.2935,
+    "latency_b128_per_image_ms": 0.5077,
+    "backend": "qnnpack"
+  },
+  "baseline_dynamic": {
+    "test_acc": 0.9197,
+    "size_kb": 1250.4,
+    "latency_b1_ms": 0.5813,
+    "latency_b128_per_image_ms": 0.4916,
+    "backend": "qnnpack"
+  },
+  "baseline_static": {
+    "test_acc": 0.9207,
+    "size_kb": 982.3,
+    "latency_b1_ms": 1.0409,
+    "latency_b128_per_image_ms": 0.5284,
+    "backend": "qnnpack",
+    "calibration": "500 random training images"
+  },
+  "baseline": {
+    "variant": "baseline",
+    "kind": "float32",
+    "params": 997434,
+    "test_acc": 0.9197,
+    "size_kb": 3899.2,
+    "latency_b1_ms": 0.3008,
+    "latency_b128_per_image_ms": 0.5428,
+    "backend": "qnnpack"
+  },
+  "pruned (structured 50 %)": {
+    "variant": "pruned (structured 50 %)",
+    "kind": "float32",
+    "params": 476474,
+    "test_acc": 0.9244,
+    "size_kb": 1864.2,
+    "latency_b1_ms": 0.1747,
+    "latency_b128_per_image_ms": 0.1867,
+    "backend": "qnnpack"
+  },
+  "distilled student": {
+    "variant": "distilled student",
+    "kind": "float32",
+    "params": 102482,
+    "test_acc": 0.9133,
+    "size_kb": 403.4,
+    "latency_b1_ms": 0.1571,
+    "latency_b128_per_image_ms": 0.1504,
+    "backend": "qnnpack"
+  },
+  "dynamic quant": {
+    "variant": "dynamic quant",
+    "kind": "int8 dynamic",
+    "params": 997434,
+    "test_acc": 0.9197,
+    "size_kb": 1250.4,
+    "latency_b1_ms": 0.5987,
+    "latency_b128_per_image_ms": 0.5028,
+    "backend": "qnnpack"
+  },
+  "static quant": {
+    "variant": "static quant",
+    "kind": "int8 static",
+    "params": 997434,
+    "test_acc": 0.9207,
+    "size_kb": 982.3,
+    "latency_b1_ms": 1.1524,
+    "latency_b128_per_image_ms": 0.5286,
+    "backend": "qnnpack"
+  },
+  "pruned + static quant": {
+    "variant": "pruned + static quant",
+    "kind": "int8 static",
+    "params": 476474,
+    "test_acc": 0.9242,
+    "size_kb": 473.3,
+    "latency_b1_ms": 0.6658,
+    "latency_b128_per_image_ms": 0.1455,
+    "backend": "qnnpack"
+  },
+  "distilled + static quant": {
+    "variant": "distilled + static quant",
+    "kind": "int8 static",
+    "params": 102482,
+    "test_acc": 0.9135,
+    "size_kb": 107.7,
+    "latency_b1_ms": 0.5609,
+    "latency_b128_per_image_ms": 0.1153,
+    "backend": "qnnpack"
+  },
+  "pruned + dynamic quant": {
+    "variant": "pruned + dynamic quant",
+    "kind": "int8 dynamic",
+    "params": 476474,
+    "test_acc": 0.9243,
+    "size_kb": 538.4,
+    "latency_b1_ms": 0.4165,
+    "latency_b128_per_image_ms": 0.1832,
+    "backend": "qnnpack"
+  },
+  "distilled + dynamic quant": {
+    "variant": "distilled + dynamic quant",
+    "kind": "int8 dynamic",
+    "params": 102482,
+    "test_acc": 0.9136,
+    "size_kb": 145.8,
+    "latency_b1_ms": 0.3466,
+    "latency_b128_per_image_ms": 0.1488,
+    "backend": "qnnpack"
+  }
+}

@@ -1,0 +1,5 @@
+calibration_data,test_acc
+500 random training images,0.9207
+500 images of one class (trouser),0.9205
+500 all-black images,0.7408
+500 Gaussian-noise images (std 3),0.9201

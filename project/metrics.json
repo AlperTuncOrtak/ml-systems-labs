@@ -1,0 +1,36 @@
+{
+  "model": "ProjectCNN float32 baseline",
+  "params": 1676650,
+  "mflops_per_image": 39.8,
+  "test_acc": 0.9385,
+  "macro_f1": 0.9382,
+  "per_class_acc": {
+    "T-shirt/top": 0.899,
+    "Trouser": 0.992,
+    "Pullover": 0.915,
+    "Dress": 0.952,
+    "Coat": 0.922,
+    "Sandal": 0.987,
+    "Shirt": 0.786,
+    "Sneaker": 0.98,
+    "Bag": 0.99,
+    "Ankle boot": 0.962
+  },
+  "size_mb": 6.719,
+  "latency_b1_ms_median": 0.3597,
+  "latency_b1_ms_p95": 0.5246,
+  "latency_setup": "CPU, 1 thread, batch 1, 1000 runs",
+  "training": {
+    "device": "mps",
+    "epochs": 15,
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "scheduler": "cosine",
+    "time_s": 123.8
+  },
+  "targets_met": {
+    "test_acc >= 0.92": true,
+    "size <= 5 MB": false,
+    "latency p95 <= 50 ms": true
+  }
+}

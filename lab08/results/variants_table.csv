@@ -1,0 +1,10 @@
+variant,kind,params,test_acc,size_kb,latency_b1_ms,latency_b128_per_image_ms,fits_Cloud,fits_Edge,fits_Mobile,fits_TinyML
+baseline,float32,997434,0.9197,3899.2,0.3008,0.5428,True,True,True,False
+pruned (structured 50 %),float32,476474,0.9244,1864.2,0.1747,0.1867,True,True,True,False
+distilled student,float32,102482,0.9133,403.4,0.1571,0.1504,True,True,True,False
+dynamic quant,int8 dynamic,997434,0.9197,1250.4,0.5987,0.5028,True,True,True,False
+static quant,int8 static,997434,0.9207,982.3,1.1524,0.5286,True,True,True,False
+pruned + static quant,int8 static,476474,0.9242,473.3,0.6658,0.1455,True,True,True,False
+distilled + static quant,int8 static,102482,0.9135,107.7,0.5609,0.1153,True,True,True,False
+pruned + dynamic quant,int8 dynamic,476474,0.9243,538.4,0.4165,0.1832,True,True,True,False
+distilled + dynamic quant,int8 dynamic,102482,0.9136,145.8,0.3466,0.1488,True,True,True,False

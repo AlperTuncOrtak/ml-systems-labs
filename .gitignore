@@ -6,3 +6,4 @@ __pycache__/
 .DS_Store
 lab06/checkpoints/
 lab07/models/
+lab08/onnx/

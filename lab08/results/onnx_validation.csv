@@ -1,0 +1,4 @@
+model,onnx_kb,max_abs_diff_vs_pytorch,within_1e-4,pytorch_test_acc,onnx_test_acc,pytorch_b1_ms,onnxruntime_b1_ms,pytorch_b128_per_image_ms,onnxruntime_b128_per_image_ms
+baseline,3897.9,3.43e-05,True,0.9197,0.9197,0.2963,0.6847,0.2795,0.6123
+structured_50,1862.9,3.43e-05,True,0.9244,0.9244,0.1607,0.2031,0.1363,0.1841
+student_distilled,402.0,2.29e-05,True,0.9133,0.9133,0.1469,0.1532,0.1214,0.1459

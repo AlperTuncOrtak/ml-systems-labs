@@ -1,0 +1,17 @@
+generated_utc: '2026-12-19T10:57:47+00:00'
+source: torchvision.datasets.FashionMNIST (Zalando Research), MIT license
+seed: 42
+sha256:
+  train_images: 2e487a6c89124f78f2d7521542223cafe96f7123c3ca13d447772ac6ecbb3012
+  train_labels: e3245b63f7c40d1c8b652835f19744d970c1613b40ddac6bcfc87b9c46e16a0b
+  test_images: c867c93ff95360594e8ec3287995350b824dd110b11595c0e13d5423f621867a
+  test_labels: d51d859896c55775b9e9e219b77ff03bcec1b6ac322f313544dc3f9e7bc94fae
+  train_split_indices: 8491697a94476a8538c34c8d9d744d92c5d547d31e69972144f8f96236dc657c
+  val_split_indices: 08d6a2c4bbf50f604be5e5a9fb497b736467d460812b71b2f5f043e24d7f1244
+sizes:
+  train: 55000
+  val: 5000
+  test: 10000
+normalisation_from_train_split:
+  mean: 0.2856
+  std: 0.3527

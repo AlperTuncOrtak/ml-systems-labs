@@ -1,0 +1,19 @@
+# Individual project: on-device Fashion-MNIST clothing classifier under a 5 MB / 50 ms budget.
+seed: 42
+device: auto                  # mps if available, else cpu (training only; latency is measured on CPU)
+data:
+  root: data                  # relative to the repo root
+  val_size: 5000
+  batch_size: 128
+  num_workers: 1
+train:
+  epochs: 15
+  lr: 0.001
+  scheduler: cosine           # best schedule in Lab 6
+targets:                      # from the proposal
+  test_acc_min: 0.92
+  size_mb_max: 5.0
+  latency_ms_max: 50.0
+latency:
+  threads: 1
+  runs: 1000
