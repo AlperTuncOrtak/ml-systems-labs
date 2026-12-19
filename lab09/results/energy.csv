@@ -1,0 +1,4 @@
+run,duration_s,energy_kwh,energy_wh,cpu_energy_wh,gpu_energy_wh,ram_energy_wh,cpu_power_w,gpu_power_w,ram_power_w,emissions_g_co2eq,grid_g_per_kwh,cpu_model,gpu_model,tracking_mode,country,device,epochs,test_acc,images_processed,energy_mwh_per_image,avg_power_w,energy_above_idle_wh
+idle_15s,15.0,8.53083e-05,0.08531,0.04848,8e-05,0.03675,5.6,0.01,6.0,0.05402,633.2,Apple M5,Apple M5,machine,Poland,,,,,,20.47,0.0
+training_run,47.01,0.0003478681,0.34787,0.1144,0.16653,0.06693,6.42,0.0,6.0,0.22028,633.2,Apple M5,Apple M5,machine,Poland,mps,8.0,0.9197,440000.0,0.00079,26.64,0.08051
+inference_run,3.27,3.39316e-05,0.03393,0.01844,0.0,0.01549,5.63,0.0,6.0,0.02149,633.2,Apple M5,Apple M5,machine,Poland,"cpu, 1 thread, batch 1",,0.9197,10000.0,0.00339,37.35,0.01533

@@ -1,0 +1,37 @@
+{
+  "setup": "batch 1, CPU, 1 thread, 5 trials in new processes x (10 warm-up + 100 timed calls)",
+  "p50_ms": 0.2781,
+  "p95_ms": 0.2901,
+  "p99_ms": 0.3214,
+  "max_ms": 0.3939,
+  "mean_ms": 0.28,
+  "std_ms": 0.0091,
+  "trial_p50_ms": [
+    0.278,
+    0.2762,
+    0.2758,
+    0.2823,
+    0.2781
+  ],
+  "trial_p99_ms": [
+    0.3048,
+    0.3059,
+    0.3008,
+    0.2964,
+    0.3425
+  ],
+  "cold_start": {
+    "first_call_ms_per_trial": [
+      8.04,
+      0.544,
+      0.514,
+      0.525,
+      0.555
+    ],
+    "first_call_over_p50": 2.0,
+    "second_call_ms_median": 0.2906,
+    "warmup_calls_2_to_10_median_ms": 0.2807,
+    "python_and_torch_import_ms_median": 618.0,
+    "model_load_ms_median": 2.39
+  }
+}

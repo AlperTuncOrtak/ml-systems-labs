@@ -1,0 +1,19 @@
+{
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "machine": "arm64",
+  "python": "3.11.8",
+  "torch": "2.3.1",
+  "logical_cpus": 10,
+  "torch_default_threads": 10,
+  "chip": "Apple M5",
+  "model": "Mac17,2",
+  "performance_cores": "4",
+  "efficiency_cores": "6",
+  "memory_gb": 16.0,
+  "power_source": "AC",
+  "battery_line": "-InternalBattery-0 (id=34734179)\t97%; charging; 0:20 remaining present: true",
+  "low_power_mode": false,
+  "load_average": "{ 4.53 5.14 5.79 }",
+  "cpu_percent_over_3s": 12.2,
+  "memory_used_percent": 73.6
+}

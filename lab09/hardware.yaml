@@ -1,0 +1,15 @@
+# Peaks for the roofline of the Apple M5 (10-core CPU: 4 performance + 6 efficiency cores).
+# Apple publishes the memory bandwidth but no CPU FLOP/s figure, so the compute peaks are the
+# closest published measurements: single-core FP32 microbenchmarks of the Apple M4, which has the
+# same core layout (Uni Jena SME microbenchmarks, scalable.uni-jena.de/opt/sme/micro.html).
+# Matrix multiplication in PyTorch on macOS goes through Apple's BLAS, which uses the matrix unit
+# (SME/AMX). There is one matrix unit per CPU cluster, shared by the cluster's cores.
+chip: Apple M5
+peak_gflops_fp32: 2365              # P-cluster matrix unit 2008 + E-cluster matrix unit 357 (SME FMOPA, M4)
+peak_gflops_fp32_one_core: 2008     # one P core can drive the whole P-cluster matrix unit
+peak_gflops_neon_all_cores: 704     # vector units only: 4 P x 107 + 6 E x 46 (FMLA Neon, M4)
+peak_bandwidth_gb_s: 153            # Apple, M5 press release (Oct 2025)
+sources:
+  - https://www.apple.com/newsroom/2025/10/apple-unleashes-m5-the-next-big-leap-in-ai-performance-for-apple-silicon/
+  - https://scalable.uni-jena.de/opt/sme/micro.html
+  - https://github.com/tzakharko/m4-sme-exploration

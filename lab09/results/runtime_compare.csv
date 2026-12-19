@@ -1,0 +1,4 @@
+model,pytorch_p50_mean_ms,pytorch_p50_trial_std_ms,ort_p50_mean_ms,ort_p50_trial_std_ms,pytorch_p95_ms,pytorch_p99_ms,ort_p95_ms,ort_p99_ms,ort_minus_pytorch_ms,ort_over_pytorch,diff_over_2x_spread,welch_p,verdict
+baseline,0.27627,0.0018,0.6138,0.00099,0.28875,0.30433,0.63442,0.65242,0.33753,2.22173,93.71854,0.0,ONNX Runtime slower
+structured_50,0.15187,0.00022,0.19202,0.00017,0.15654,0.17413,0.19901,0.21384,0.04015,1.26441,89.61091,0.0,ONNX Runtime slower
+student_distilled,0.13504,0.00097,0.14173,0.00016,0.14009,0.15343,0.14755,0.16121,0.00669,1.04954,3.45309,0.0,ONNX Runtime slower

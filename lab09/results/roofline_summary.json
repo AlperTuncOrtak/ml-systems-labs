@@ -1,0 +1,8 @@
+{
+  "chip": "Apple M5",
+  "ridge_flop_per_byte": 15.46,
+  "best_matmul_gflops": 1889.9,
+  "best_matmul_share_of_peak": 0.799,
+  "largest_add_gb_s": 113.9,
+  "largest_add_share_of_bandwidth": 0.744
+}
