@@ -6,7 +6,7 @@ artifacts:
     path: lab10/model/structured_50.pt
     arch: lab07_cnn
     mean: 0.2860                         # normalisation the model was trained with (lab07/src/common.py)
-    std: 1.0
+    std: 0.3530
     reference_acc: 0.9244                # Lab 8 test accuracy (10,000 images)
   project_baseline:                      # individual project: ProjectCNN float32 baseline (project/)
     path: project/models/baseline_fp32.pt
