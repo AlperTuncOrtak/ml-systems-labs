@@ -10,3 +10,4 @@ lab08/onnx/
 lab10/logs/loadtest/
 lab10/pytest-report.xml
 .pytest_cache/
+!lab10/tests/data/
