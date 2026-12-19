@@ -25,3 +25,4 @@ Each lab has its own folder with `report.md`, `src/` (code) and `results/` (outp
 | [lab07](lab07/report.md) | Compression: pruning and distillation |
 | [lab08](lab08/report.md) | Quantization and export |
 | [lab09](lab09/report.md) | Benchmarking and acceleration concepts |
+| [lab10](lab10/report.md) | Deployment and MLOps |
