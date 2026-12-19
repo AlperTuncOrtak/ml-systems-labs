@@ -1,0 +1,4 @@
+model,test_acc,params,size_dense_kb,mflops_dense,latency_b1_ms,latency_b128_per_image_ms,train_time_s
+baseline,0.9197,997434,3899.2,60.06,0.2808,0.5115,50.6
+student_plain,0.9173,102482,403.4,11.24,0.1588,0.1623,18.3
+student_distilled,0.9133,102482,403.4,11.24,0.1589,0.1632,30.2

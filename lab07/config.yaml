@@ -1,0 +1,36 @@
+# Lab 7 config: compression with pruning and distillation.
+seed: 42
+device: auto            # auto = Apple GPU (mps) if available, else CPU; latency is always measured on CPU
+data:
+  root: data            # relative to the repo root
+  val_size: 5000
+  batch_size: 128
+  num_workers: 1        # best value from Lab 6
+
+teacher:                # oversized baseline, about 1M parameters
+  channels: [32, 64, 128]
+  hidden: 144
+  epochs: 8
+  lr: 0.001
+
+pruning:
+  sparsities: [0, 0.25, 0.5, 0.75, 0.9, 0.95]
+  filter_fractions: [0.1, 0.25, 0.5]
+  finetune_epochs: 3
+  finetune_lr: 0.0005
+
+student:                # about 100k parameters
+  channels: [16, 32, 32]
+  hidden: 56
+  epochs: 8
+  lr: 0.001
+  temperature: 4
+  alpha: 0.5
+
+latency:
+  threads: 1
+  repeats_b1: 200
+  repeats_b128: 30
+
+energy:
+  assumed_cpu_watts: 5  # one active performance core; used only for the inference energy estimate
